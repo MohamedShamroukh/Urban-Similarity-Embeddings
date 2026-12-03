@@ -4,7 +4,7 @@
 
 A geospatial foundation model framework that learns **64-dimensional place embeddings** from open urban data. By capturing the underlying structural, functional, and spatial similarity between urban environments, this model generates transferable spatial representations that support diverse downstream tasks—including prediction, classification, cross-city transfer learning, and comparative urban analysis.
 
-## 🎯 Project Overview
+## 🎯 Project Overview:
 
 Modern urban analytics often relies on task-specific feature engineering that struggles to generalize across different cities and data availability regimes. **Urban Similarity Embeddings (USE)** addresses this by learning compact, general-purpose vector representations ($\mathbf{z} \in \mathbb{R}^{64}$) of urban micro-environments directly from open geospatial layers.
 
