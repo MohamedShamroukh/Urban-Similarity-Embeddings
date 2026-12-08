@@ -2,7 +2,7 @@
 
 > **Status:** 🚧 Active Research & Development — Codebase, pretrained embeddings, and benchmarks will be released upon publication.
 
-A geospatial foundation model framework that learns **64-dimensional place embeddings** from open urban data. By capturing the underlying structural, functional, and spatial similarity between urban environments, this model generates transferable spatial representations that support diverse downstream tasks—including prediction, classification, cross-city transfer learning, and comparative urban analysis.
+Current project developing a geospatial foundation model that learns 64-dimensional place embeddings from open urban data. The model captures transferable representations of urban environments, enabling downstream prediction and analysis tasks while providing a framework for exploring how learned spatial representations relate to the character, function, and perception of places across cities.
 
 ## 🎯 Project Overview:
 
