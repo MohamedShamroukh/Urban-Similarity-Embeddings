@@ -4,6 +4,7 @@
 
 Current research project developing geospatial representation learning methods that construct dense place embeddings from urban imagery and geospatial data. The work compares pretrained vision-language embeddings against custom self-supervised vector representations to evaluate how learned spatial features capture urban structure, function, and cross-city similarity.
 
+"My research explores whether transferable embedding spaces can capture meaningful representations of urban character and place similarity, creating a bridge between computational representations of place and established concepts from geography and urban theory."
 ---
 
 ## 🎯 Project Overview
