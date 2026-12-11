@@ -1,59 +1,41 @@
-# Urban Similarity Embeddings (USE)
+# Multimodal Place Representation & Geospatial Embeddings
 
-> **Status:** 🚧 Active Research & Development — Codebase, pretrained embeddings, and benchmarks will be released upon publication.
+An exploration of visual representation learning for satellite imagery, comparing pretrained vision-language embeddings against self-supervised vector representations for place modeling.
 
-Current project developing a geospatial foundation model that learns 64-dimensional place embeddings from open urban data. The model captures transferable representations of urban environments, enabling downstream prediction and analysis tasks while providing a framework for exploring how learned spatial representations relate to the character, function, and perception of places across cities.
+> **Note on Repository Scope:** This public repository presents high-level methodology, comparative findings, and visual outputs. Specific pipeline implementations, custom training configurations, and proprietary or experimental design details are omitted.
 
-## 🎯 Project Overview:
+---
 
-Modern urban analytics often relies on task-specific feature engineering that struggles to generalize across different cities and data availability regimes. **Urban Similarity Embeddings (USE)** addresses this by learning compact, general-purpose vector representations ($\mathbf{z} \in \mathbb{R}^{64}$) of urban micro-environments directly from open geospatial layers.
+## Visual Overview
 
-### Key Capabilities
+![Overview of satellite visual embeddings and spatial representations](path/to/embeddings-overview.png)
 
-* **64-Dimensional Spatial Representations:** Encodes multi-modal built-environment characteristics into dense, low-dimensional place vectors.
+![Comparative analysis of embedding spaces across methods](path/to/embedding-comparison.png)
 
-* **Open Urban Data Driven:** Built exclusively on accessible, globally scalable open geospatial datasets (e.g., street networks, land use, points of interest, and urban morphology).
+---
 
-* **Cross-City Transferability:** Enables zero-shot and few-shot transfer learning from data-rich cities to data-sparse urban areas.
+## Embedding Approaches
 
-* **Downstream Task Agnostic:** Directly plugs into regression, classification, clustering, and spatial similarity search pipelines.
+Place embeddings in this work are constructed using two contrasting paradigms to evaluate how generalizable vision-language features compare with domain-tailored self-supervised representations:
 
-## 🧩 Planned Downstream Applications
+1. **Pretrained Satellite Vision-Language Embeddings (`RemoteCLIP` ViT-L-14)**
+   - Uses **RemoteCLIP (ViT-L-14)** loaded via Hugging Face to extract visual embeddings from satellite imagery.
+   - Forms part of a **multimodal place representation** and serves as a benchmark to test performance against vector-based embeddings.
 
-* **Urban Flow & Activity Prediction:** Enhancing pedestrian, mobility, and socioeconomic prediction models with pretrained spatial context.
+2. **Self-Supervised Vector-Based Embeddings**
+   - Uses a more complex **self-supervised machine learning** approach to learn dense vector representations directly from unlabeled geospatial data.
+   - Builds on prior work developing **SimCLR-based representation-learning frameworks** tailored to geospatial applications.
 
-* **Functional Zone Classification:** Automated land-use and urban typology mapping across diverse municipalities.
+---
 
-* **Cross-City Transfer Learning:** Porting predictive urban models across cities without extensive local recalibration.
+## Technical Capabilities Demonstrated
 
-* **Urban Similarity & Analogue Search:** Identifying functionally and morphologically comparable neighborhoods across different regions for urban planning and regeneration benchmarking.
+- Extracting, analyzing, and interpreting high-dimensional embeddings across **pretrained** and **self-supervised** paradigms.
+- Evaluating trade-offs between vision-language representations and self-supervised geospatial vector spaces for place modeling.
+- Designing and structuring end-to-end representation learning workflows for satellite and spatial data.
 
-## 📂 Planned Repository Structure
+---
 
-```
-urban-similarity-embeddings/
-├── data/               # Open geospatial data loaders & spatial tiling pipelines
-├── models/             # Self-supervised geospatial encoder architectures (64-D output)
-├── embeddings/         # Pretrained city embedding indices & extraction scripts
-├── downstream/         # Evaluation benchmarks (prediction, classification, transfer)
-├── notebooks/          # Exploratory spatial similarity & UMAP/t-SNE visualizations
-└── README.md
-```
+## Evaluation & Findings
 
-## 👥 Authors & Affiliation
-
-* **Mohamed Shamroukh** | Loughborough University | [m.shamroukh@lboro.ac.uk](mailto:m.shamroukh@lboro.ac.uk)
-* **Dr. Asya Natapov** | Loughborough University
-* **Dr. Taimaz Larimian** | Loughborough University
-* **Dr. Yasir Ali** | Loughborough University
-
-## 📌 Roadmap
-
-* [x] Spatial grid standardization & open urban data ingestion pipeline
-* [ ] Self-supervised representation learning & 64-D embedding extraction
-* [ ] Cross-city transfer learning & downstream predictive benchmarking
-* [ ] Public release of pretrained embeddings, weights, and paper citation
-
-## 📚 Citation
-
-*Publication and dataset citations will be added here upon release.*
+*Summary of comparative metrics, qualitative embedding behavior, and key takeaways goes here—keeping exact experimental setups and novel techniques high-level.*
