@@ -81,7 +81,7 @@ urban-similarity-embeddings/
 ## 📌 Roadmap
 
 * [ ] Standardized spatial sampling & multimodal data preparation
-* [ ] Comparative evaluation of `RemoteCLIP` (`ViT-L-14`) vs. self-supervised (`SimCLR`-based) embeddings
+* [ ] Comparative evaluation of `RemoteCLIP` (`ViT-L-14`) vs. self-supervised embeddings
 * [ ] Cross-city transfer & downstream benchmarking
 * [ ] Public release of code, embeddings, and publication details
 
